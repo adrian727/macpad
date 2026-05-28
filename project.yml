@@ -1,0 +1,18 @@
+name: MacPad
+options:
+  bundleIdPrefix: com.example
+targets:
+  MacPad:
+    type: application
+    platform: macOS
+    deploymentTarget: "12.0"
+    sources:
+      - Sources
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      SWIFT_OBJC_BRIDGING_HEADER: Sources/MacPad-Bridging-Header.h
+      FRAMEWORK_SEARCH_PATHS: $(inherited) $(PROJECT_DIR)/Frameworks
+      LD_RUNPATH_SEARCH_PATHS: $(inherited) @executable_path/../Frameworks
+    dependencies:
+      - framework: Frameworks/Scintilla.framework
+        embed: true

@@ -1,0 +1,13 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/
+.DS_Store
+
+# Scintilla Source (will be fetched by setup.sh)
+vendor/
+
+# Local Frameworks (built by setup.sh)
+Frameworks/Scintilla.framework
